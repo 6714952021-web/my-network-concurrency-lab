@@ -19,13 +19,7 @@ Repository นี้จัดทำขึ้นเพื่อส่งแบบ
 - [📂 project](./project) : บรรจุไฟล์ซอร์สโค้ดและรูปภาพของแบบฝึกหัดที่ 3
 
 ---
+## Multithreading
+<img width="1919" height="1031" alt="Screenshot 2026-12-11 112537" src="https://github.com/user-attachments/assets/80cb341c-216d-4f51-b28b-3ce30f8abd40" />
+---
 
-## ⚙️ วิธีการทดสอบและรันโปรแกรม
-
-### 1. การติดตั้งไลบรารีที่จำเป็น
-```bash
-# ติดตั้งสำหรับการทดสอบ Multithreading
-pip install requests
-
-# ติดตั้งสำหรับการทดสอบ Asynchronous
-pip install aiohttp
